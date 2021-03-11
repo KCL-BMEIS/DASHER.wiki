@@ -55,3 +55,6 @@ New  Pages:
 - [Pseudonymise - Missing structure](Test%20Pseudonymise%20Missing%20structure)
 - [Pseudonymise - Local research](Test%20Pseudonymise%20Local%20research)
 - [Restarting Docker](Test%20Restart%20Docker)
+
+
+[Regulatory Information](Regulatory%20Information)
