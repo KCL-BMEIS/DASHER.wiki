@@ -2,6 +2,8 @@ New  Pages:
 
 [Home](Home)
 
+[Regulatory Information](Regulatory%20Information)
+
 [Installation Guide](Installation%20Guide)
 - [Test Release Version 4 Notes](Install%20Test%20Release%20Version%204%20Notes)
   - [Tested Platforms](Install%20Tested%20Platforms%20System%20Requirements%20and%20Other%20Considerations)
@@ -57,4 +59,4 @@ New  Pages:
 - [Restarting Docker](Test%20Restart%20Docker)
 
 
-[Regulatory Information](Regulatory%20Information)
+
