@@ -7,7 +7,7 @@
 --------------------
 ## Updating Docker images and XNAT Container
 
-If your version of DASHER does not container the script *./Linux/update_images.sh*, downlaod it from here and place in the Linux directory:
+If your version of DASHER does not container the script *./Linux/update_images.sh*, download it from here and place in the Linux directory:
 
 https://github.com/KCL-BMEIS/DASHER/blob/master/Linux/update_images.sh
 
