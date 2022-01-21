@@ -17,7 +17,7 @@ The script can be edited to select different Docker base images. It will update 
 cd Linux
 sudo ./update_iamges.sh
 ```
-You may have issues updating to the latest version of Nginx if you have SSL certificates installed. You may have to edit the file *./nginx/xnat.conf* to conform tot he latest version and rerun the script. 
+You may have issues updating to the latest version of Nginx if you have SSL certificates installed. You may have to edit the file *./nginx/xnat.conf* to conform to the latest version and rerun the script. 
  
 ## Reinstalling DASHER
 
