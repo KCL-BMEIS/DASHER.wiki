@@ -11,10 +11,14 @@ If your version of DASHER does not container the script *./Linux/update_images.s
 
 https://github.com/KCL-BMEIS/DASHER/blob/master/Linux/update_images.sh
 
-The script can be edited to select different Docker images. It will update the Docker images used for Nginx and Postgresql and update software running in the XNAT container and set it to update nightly.
+The script can be edited to select different Docker base images. It will update the Docker images used for Nginx and Postgresql and update software running in the XNAT container and set it to update nightly. Warning, this will restart DASHER.
 
-
-
+```
+cd Linux
+sudo ./update_iamges.sh
+```
+You may have issues updating to the latest version of Nginx if you have SSL certificates installed. You may have to edit the file *./nginx/xnat.conf* to conform tot he latest version and rerun the script. 
+ 
 ## Reinstalling DASHER
 
 If you need to reinstall DASHER, follow the [Linux instructions](Install%20Updating%20DASHER%20on%20Linux) or [Windows Instructions](Install%20Updating%20DASHER%20on%20Windows) for updating DASHER. 
